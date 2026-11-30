@@ -1,0 +1,5 @@
+check,result,status
+Main dataset row count,101053,INFO
+Duplicate full rows,0,PASS
+Dashboard job record ID unique,True,PASS
+Dashboard job record count matches main data,True,PASS

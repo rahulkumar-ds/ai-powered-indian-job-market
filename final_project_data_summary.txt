@@ -1,0 +1,24 @@
+FINAL PROJECT DATA SUMMARY
+Job records in combined cleaned dataset: 101053
+Power BI job table rows: 101053
+Power BI job table columns: 11
+
+Most frequently detected skills:
+- JavaScript: 24841 job records
+- SQL: 17918 job records
+- Python: 16246 job records
+- HTML: 16221 job records
+- Agile: 16116 job records
+- Communication: 15974 job records
+- Java: 15899 job records
+- CSS: 13940 job records
+- Git: 12236 job records
+- AWS: 11022 job records
+
+Cluster sizes:
+- Cluster 0: 26288 records
+- Cluster 1: 60698 records
+
+Salary analysis: no verified normalized salary export was available.
+
+Interpretation caution: all findings describe the collected dataset only.
