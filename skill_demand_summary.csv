@@ -1,0 +1,83 @@
+skill,job_count,demand_percent,category
+JavaScript,24841,28.55746901800289,Programming
+SQL,17918,20.59871703492516,Databases & Data Engineering
+Python,16246,18.676568643229945,Programming
+HTML,16221,18.647828386177085,Other / Review
+Agile,16116,18.52711930655508,Other / Review
+Communication,15974,18.36387464649484,Other / Review
+Java,15899,18.27765387533626,Programming
+CSS,13940,16.025567332674225,Other / Review
+Git,12236,14.06663141195135,Development & Tools
+AWS,11022,12.671004529464511,Databases & Data Engineering
+MySQL,10346,11.893867978755202,Databases & Data Engineering
+Problem Solving,9943,11.430575035063113,Other / Review
+Azure,9221,10.600556411376544,Databases & Data Engineering
+PHP,8690,9.990113351573816,Programming
+Linux,7159,8.230060009656727,Development & Tools
+C#,7007,8.055319246775342,Programming
+Teamwork,6943,7.981744188720024,Other / Review
+Machine Learning,6613,7.6023727956222835,Machine Learning & AI
+C++,6320,7.265536982962775,Programming
+Kubernetes,5251,6.036603591382521,Other / Review
+Google Cloud,4947,5.6871220656197545,Databases & Data Engineering
+Project Management,4931,5.668728301105925,Other / Review
+Scrum,4617,5.307750672522015,Other / Review
+Docker,4562,5.244522107005725,Development & Tools
+Microsoft SQL Server,4251,4.886993309268158,Other / Review
+Apache Spark,4231,4.864001103625871,Databases & Data Engineering
+Leadership,3900,4.483480100246016,Other / Review
+PostgreSQL,3870,4.448991791782586,Databases & Data Engineering
+NoSQL,3849,4.424849975858184,Other / Review
+ETL,3463,3.98110040696204,Databases & Data Engineering
+MongoDB,3107,3.571839146529326,Databases & Data Engineering
+GitHub,2751,3.162577886096613,Development & Tools
+Bash,2336,2.6854896190191524,Other / Review
+Kafka,2158,2.480858988802796,Other / Review
+REST API,2157,2.4797093785206816,Development & Tools
+Go,2110,2.4256776952613066,Programming
+TypeScript,2103,2.417630423286506,Programming
+Power BI,2013,2.314165497896213,Data Analysis & BI
+Statistics,1966,2.260133814636838,Data Analysis & BI
+Scala,1830,2.1037868162692845,Programming
+Hadoop,1768,2.0325109787781943,Databases & Data Engineering
+Databricks,1667,1.9164003402846437,Other / Review
+Natural Language Processing,1481,1.702572827811372,Machine Learning & AI
+Excel,1478,1.699123996965029,Data Analysis & BI
+Snowflake,1412,1.6232497183454808,Other / Review
+Django,1371,1.5761156967787922,Development & Tools
+R,1343,1.5439266088795898,Programming
+Tableau,1334,1.533580116340561,Data Analysis & BI
+Regression,1110,1.2760674131469432,Other / Review
+Deep Learning,1084,1.2461775458119695,Machine Learning & AI
+Airflow,1048,1.2047915756558527,Other / Review
+TensorFlow,950,1.092129768008645,Machine Learning & AI
+PyTorch,854,0.9817671809256662,Machine Learning & AI
+Generative AI,684,0.7863334329662245,Machine Learning & AI
+Large Language Models,678,0.7794357712735382,Other / Review
+Flask,623,0.7162072057572483,Development & Tools
+Computer Vision,606,0.696663830961304,Machine Learning & AI
+Pandas,576,0.6621755224978731,Data Analysis & BI
+Scikit-learn,490,0.563309038236038,Machine Learning & AI
+NumPy,474,0.5449152737222082,Data Analysis & BI
+Critical Thinking,433,0.4977812521555192,Other / Review
+Oracle Database,391,0.4494976203067161,Other / Review
+Clustering,351,0.4035132090221415,Other / Review
+Google Analytics,335,0.3851194445083116,Other / Review
+Keras,262,0.3011978939139632,Other / Review
+FastAPI,244,0.2805049088359046,Other / Review
+Classification,228,0.2621111443220748,Other / Review
+Looker,149,0.1712919320350401,Other / Review
+Prompt Engineering,145,0.1666934909065826,Other / Review
+Matplotlib,142,0.1632446600602395,Data Analysis & BI
+VS Code,130,0.1494493366748672,Other / Review
+Hypothesis Testing,99,0.1138114179293219,Other / Review
+Probability,77,0.0885199917228059,Other / Review
+Time Series Analysis,77,0.0885199917228059,Other / Review
+Jupyter,76,0.0873703814406916,Other / Review
+Seaborn,55,0.0632285655162899,Data Analysis & BI
+Recommendation Systems,53,0.0609293449520612,Other / Review
+XGBoost,37,0.0425355804382314,Other / Review
+Plotly,36,0.041385970156117,Other / Review
+Streamlit,16,0.0183937645138298,Other / Review
+A/B Testing,12,0.0137953233853723,Other / Review
+LightGBM,5,0.0057480514105718,Other / Review

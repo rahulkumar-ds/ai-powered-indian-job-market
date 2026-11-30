@@ -1,0 +1,12 @@
+column,missing_percent
+job_record_id,0.0
+job_title,0.0
+company,0.0
+location,0.0
+source_dataset,0.0
+experience_raw,0.99
+posting_date_raw,0.0
+description_available,0.0
+record_index,0.0
+extracted_skills_raw,0.0
+detected_skill_count,0.0

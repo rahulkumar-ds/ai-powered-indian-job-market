@@ -1,0 +1,13 @@
+field_name,description
+job_record_id,Unique sequential row identifier created for this project export.
+record_index,Zero-based row index used to align outputs created from the same ordered dataset.
+job_title,"Job title copied from the selected source column, if available."
+company,"Company or employer label copied from the source, if available."
+location,"Location label copied from the source, if available."
+source_dataset,"Name or label of the source dataset, if available."
+experience_raw,Original experience field; units and meaning require source validation.
+posting_date_raw,Original posting-date field; format may vary.
+description_available,True when the selected description field is non-missing.
+extracted_skills_raw,"Skill list exported by Notebook 05, stored as text."
+detected_skill_count,Number of distinct skills detected by Notebook 05.
+cluster,"Numeric cluster assigned by Notebook 07, when a safe join is available."

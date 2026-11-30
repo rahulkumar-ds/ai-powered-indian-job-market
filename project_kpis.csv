@@ -1,0 +1,11 @@
+kpi,value
+total_job_records,101053.0
+unique_job_titles,40022.0
+unique_companies,20816.0
+unique_location_labels,2816.0
+data_sources,2.0
+records_with_description,101053.0
+records_with_detected_skills,86986.0
+distinct_detected_skills,82.0
+clusters_created,2.0
+valid_salary_records,
